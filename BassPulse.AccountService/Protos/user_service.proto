@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option csharp_namespace = "BassPulse.AccountService";
+
+//import "google/protobuf/duration.proto";
+import "google/protobuf/timestamp.proto";
+import "google/protobuf/wrappers.proto";
+
+package accountservice;
+
+message UserInfo {
+	string email = 1;
+	google.protobuf.StringValue firstName = 2;
+	google.protobuf.StringValue lastName = 3;
+}
+
+message UserProfile {
+	int32 id = 1;
+	string email = 2;
+	string firstName = 3;
+	string lastName = 4;
+	google.protobuf.Timestamp createdDate = 5;
+	int32 accountType = 6; 
+}
+
+service ProfileService {
+	rpc GetOrCreateAccount (UserInfo) returns (UserProfile);
+}

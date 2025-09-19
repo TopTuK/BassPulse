@@ -1,0 +1,48 @@
+syntax = "proto3";
+
+option csharp_namespace = "BassPulse.UserProjectService";
+
+//import "google/protobuf/duration.proto";
+import "google/protobuf/timestamp.proto";
+import "google/protobuf/wrappers.proto";
+
+package accountservice;
+
+message UserInfo {
+	int32 id = 1;
+}
+
+message UserProjectInfo {
+	int32 userId = 1;
+	int32 projectId = 2;
+}
+
+message UserProject {
+	int32 id = 1;
+	string projectId = 2;
+	string title = 3;
+	string description = 4;
+	google.protobuf.Timestamp createdDate = 5;
+}
+
+message UserProjects {
+	repeated UserProject projects = 1;
+}
+
+message CreateProjectRequest {
+	int32 userId = 1;
+
+	string title = 2;
+	google.protobuf.StringValue description = 3;
+
+	string fileName = 4;
+	string filePath = 5;
+	string webPath = 6;
+}
+
+service UserProjectService {
+	rpc GetUserProjects (UserInfo) returns (UserProjects);
+	rpc CreateProject (CreateProjectRequest) returns (UserProject);
+	rpc DeleteProject (UserProjectInfo) returns (UserProject);
+	rpc GetUserProject (UserProjectInfo) returns (UserProject);
+}

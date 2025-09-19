@@ -1,0 +1,83 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35208.52
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BassPulse.WebApi", "BassPulse.WebApi\BassPulse.WebApi.csproj", "{07796A68-05DF-4309-8B59-F8BB8F67C8CF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BassPulse.AppHost", "BassPulse.AppHost\BassPulse.AppHost.csproj", "{2948CC28-07DE-4BC8-82B3-710B4B878BED}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BassPulse.ServiceDefaults", "BassPulse.ServiceDefaults\BassPulse.ServiceDefaults.csproj", "{D386A338-93C5-4280-A6D6-8DDF642D20AC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BassPulse.AudioController", "BassPulse.AudioController\BassPulse.AudioController.csproj", "{174F14AF-99FA-40E7-8BFE-C38B5FF3AF1F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BassPulse.GrainClasses", "BassPulse.GrainClasses\BassPulse.GrainClasses.csproj", "{954BDF33-2A66-416B-AC0E-B9014E40F680}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BassPulse.AppDomain", "BassPulse.AppDomain\BassPulse.AppDomain.csproj", "{1AABE280-EC61-48D7-BC4A-24A0691EF5AE}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BassPulse.AccountService", "BassPulse.AccountService\BassPulse.AccountService.csproj", "{6E4CBFFA-7B24-43C1-BB96-82EEFD408682}"
+EndProject
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "webapp", "webapp\webapp.esproj", "{CB609ABB-D81A-46BF-9ECC-4D6C7A7D0F18}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BassPulse.GrainInterfaces", "BassPulse.GrainInterfaces\BassPulse.GrainInterfaces.csproj", "{C6AB85EE-F649-4E87-95A4-0B3D019666B2}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "BassPulse.StemService", "BassPulse.StemService\BassPulse.StemService.pyproj", "{8048B5BF-093E-4047-A3F1-F5039F164CF4}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "BassPulse.TabService", "BassPulse.TabService\BassPulse.TabService.pyproj", "{2A7358A8-8D3A-487F-8747-78E8DAD04F97}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{07796A68-05DF-4309-8B59-F8BB8F67C8CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07796A68-05DF-4309-8B59-F8BB8F67C8CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07796A68-05DF-4309-8B59-F8BB8F67C8CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07796A68-05DF-4309-8B59-F8BB8F67C8CF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2948CC28-07DE-4BC8-82B3-710B4B878BED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2948CC28-07DE-4BC8-82B3-710B4B878BED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2948CC28-07DE-4BC8-82B3-710B4B878BED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2948CC28-07DE-4BC8-82B3-710B4B878BED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D386A338-93C5-4280-A6D6-8DDF642D20AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D386A338-93C5-4280-A6D6-8DDF642D20AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D386A338-93C5-4280-A6D6-8DDF642D20AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D386A338-93C5-4280-A6D6-8DDF642D20AC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{174F14AF-99FA-40E7-8BFE-C38B5FF3AF1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{174F14AF-99FA-40E7-8BFE-C38B5FF3AF1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{174F14AF-99FA-40E7-8BFE-C38B5FF3AF1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{174F14AF-99FA-40E7-8BFE-C38B5FF3AF1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{954BDF33-2A66-416B-AC0E-B9014E40F680}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{954BDF33-2A66-416B-AC0E-B9014E40F680}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{954BDF33-2A66-416B-AC0E-B9014E40F680}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{954BDF33-2A66-416B-AC0E-B9014E40F680}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1AABE280-EC61-48D7-BC4A-24A0691EF5AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AABE280-EC61-48D7-BC4A-24A0691EF5AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AABE280-EC61-48D7-BC4A-24A0691EF5AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AABE280-EC61-48D7-BC4A-24A0691EF5AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E4CBFFA-7B24-43C1-BB96-82EEFD408682}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E4CBFFA-7B24-43C1-BB96-82EEFD408682}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E4CBFFA-7B24-43C1-BB96-82EEFD408682}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E4CBFFA-7B24-43C1-BB96-82EEFD408682}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB609ABB-D81A-46BF-9ECC-4D6C7A7D0F18}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB609ABB-D81A-46BF-9ECC-4D6C7A7D0F18}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB609ABB-D81A-46BF-9ECC-4D6C7A7D0F18}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{CB609ABB-D81A-46BF-9ECC-4D6C7A7D0F18}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB609ABB-D81A-46BF-9ECC-4D6C7A7D0F18}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB609ABB-D81A-46BF-9ECC-4D6C7A7D0F18}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{C6AB85EE-F649-4E87-95A4-0B3D019666B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6AB85EE-F649-4E87-95A4-0B3D019666B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6AB85EE-F649-4E87-95A4-0B3D019666B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6AB85EE-F649-4E87-95A4-0B3D019666B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8048B5BF-093E-4047-A3F1-F5039F164CF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8048B5BF-093E-4047-A3F1-F5039F164CF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2A7358A8-8D3A-487F-8747-78E8DAD04F97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2A7358A8-8D3A-487F-8747-78E8DAD04F97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18D8E9CD-43A5-4616-BD71-308C61BCE0F1}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+@BassPulse.AccountService_HostAddress = http://localhost:5265
+
+GET {{BassPulse.AccountService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
